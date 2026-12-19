@@ -2,6 +2,10 @@
 
 Status: Working specification. Capabilities described here are requirements, not claims of implementation.
 
+## First audience
+
+Start with creators building projects, including NFT creators developing artwork and launch materials. Their default workspace is a large project canvas with a collapsible sidebar. Keep project selection, media, and optional campaign planning close at hand. Show chat and supporting controls when requested. Business operations remains a separate workspace template.
+
 ## Purpose
 
 Help people operate and grow a business or creative practice through agents that understand their context, propose useful directions, and complete agreed work.
@@ -31,6 +35,34 @@ The three UI concepts should become complementary views over the same task and r
 | Editorial studio | What are we making, and what stage is each deliverable in? |
 
 Switching views must preserve the current work, approvals, and context. Canvas nodes should open the same records available in the other views. Users should be able to set a preferred view.
+
+## Workspace defaults and community extensions
+
+At setup, ask what the workspace is for and offer a blank workspace and editable starter templates. Workspace owners choose their preferred view and which dashboard sections to show. A shared workspace model should support tasks and creative work outside marketing.
+
+The command center starts with decisions that need attention, then shows the agent roster, current status, upcoming work, and output files by category. A blank canvas accepts agents, files, and notes. Conversation belongs to the canvas so its context can carry forward. Linked memory uses small notes, explicit links, and backlinks. The visualizer follows links to help people understand context and trace its source.
+
+Start extensions with declarative presets that select existing sections and views. Publish a versioned format so people can share presets and later package templates, workflows, tools, and view modules. A future catalog should show who published each extension, supported versions, and the access it needs. Executable plugins require a separate runtime with explicit tool and data access.
+
+Self-hosting remains an option. A proposed hosted subscription can cover managed model usage, sync, storage, and background jobs. Preserve export and import so users can move their workspaces. Marketplace distribution, hosted inference, billing, and sync are planned.
+
+## Visual campaign planning
+
+Marketing planning is the first workflow built on the general workspace. In Living Canvas, show how the brief, creative direction, assets, and deliverables connect. A campaign can hold competing directions. Switching between them should preserve each direction's linked assets and outputs. Reuse assets across directions and let users create their own categories. Examples include design, talent, mood boards, photography, copy, and voice.
+
+Keep campaigns optional for general agent tasks. Store campaign records alongside workspace context so the same output can appear in an editorial queue and the same decision can appear in the command center as those integrations develop.
+
+## Asset library and archive
+
+Show image, video, audio, and text previews directly on output cards. Keep one workspace media record for each asset, with its category, intended use, and canvas references. Archiving removes it from active browsing and keeps it available through existing references. Restoring returns it to the active library.
+
+A freeform canvas places media, text, and agent cards independently. Users can drop images, move elements, edit cards inline, and drag connection dots between elements. The canvas makes room when cards are added, moved, or expanded, using their rendered sizes. Connected palettes appear on the image card. Image generation uses the selected stage or source image with its upstream references. A stage can also use a reference image it points to, and the image can use that stage’s brief. Completed variations appear as connected image cards and can become inputs for more generations. From the toolbar, users can reuse an existing asset, create a local mood board palette, or save an AI generation brief. Completed model outputs should become assets in the same library as imported files. The local version keeps file data in browser storage. Its image integration runs through the local server when an API key is configured.
+
+## Multimodal model connections
+
+Keep the model ID, provider, account connection, and capabilities distinct. Represent supported inputs and outputs separately so reading an image, generating an image, transcribing audio, and generating a voice can be routed to different models. Allow a person to override the assignment for each deliverable.
+
+Start with three providers and keep the adapter interface extensible. Use provider-approved account authorization where supported and separately identify API access and billing. Verify capabilities against the connected account and model before enabling execution. The local planner stores model profiles and assignments. The local image integration uses a server-side API credential. Subscription connections and other live model integrations are planned.
 
 ## Company and creator knowledge
 

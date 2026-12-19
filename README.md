@@ -26,7 +26,17 @@ Both use the same foundation, with separate context, memory, tools, and projects
 
 Open [the workbench](agent-workbench-concepts/index.html) in a desktop browser. Pick a workspace in the sidebar and a view at the top. Create a task, open it under All work, and mark it done. Workspace data stays in browser storage when it is available.
 
-**Current status:** The local v1 supports two workspaces, three views, task tracking, sample approvals, and saved feedback. Agent activity is illustrative. Live execution and automatic learning are planned.
+**Current status:** The local v1 supports two workspaces, three views, task tracking, sample approvals, and saved feedback. **Campaign flow** lets you compare directions, link and preview assets, and plan model assignments by capability. Agent activity is illustrative. Create workspaces from templates, import dashboard presets, and link notes in the memory view. Start with a blank canvas or build a campaign from a goal and audience. The campaign canvas creates Awareness, Interest, and Action stages, each with an image brief.
+
+### Enable image generation
+
+With your image API key already set as `OPENAI_API_KEY` in your shell, run:
+
+```sh
+python3 kommo_server.py
+```
+
+Open `http://127.0.0.1:8765/`. Choose an image model from a campaign stage or an existing image. Generated images are added to the canvas and saved in the browser. The API key stays on the local server, and generations use the billing of the API account associated with the key.
 
 ## Interface
 
