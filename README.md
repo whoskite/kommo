@@ -1,4 +1,6 @@
-# Agent Workbench
+# Kommo*
+
+![Kommo promotional cover](docs/images/kommo-cover.jpg)
 
 A workspace for directing agents around your business and creative practice.
 
@@ -26,6 +28,26 @@ Open [the workbench](agent-workbench-concepts/index.html) in a desktop browser. 
 
 **Current status:** The local v1 supports two workspaces, three views, task tracking, sample approvals, and saved feedback. Agent activity is illustrative. Live execution and automatic learning are planned.
 
+## Interface
+
+### Command center
+
+See priorities, agent activity, and decisions that need your attention.
+
+![Command center showing the business workspace and review queue](docs/images/command-center.jpg)
+
+### Living canvas
+
+Inspect the connections between workspace knowledge, agents, and review.
+
+![Living canvas connecting company knowledge to planning, creation, and review](docs/images/living-canvas.jpg)
+
+### Editorial studio
+
+Follow creative work from the brief through review.
+
+![Editorial studio showing the artist workspace and its content board](docs/images/editorial-studio.jpg)
+
 ## Follow the build
 
 - [Product requirements](docs/PRODUCT.md)
@@ -38,4 +60,4 @@ Open [the workbench](agent-workbench-concepts/index.html) in a desktop browser. 
 
 The intended public project contains the reusable harness, documentation, and sanitized examples. Actual company records, private creative work, credentials, and accumulated memory belong in separate private workspace storage.
 
-Agent Workbench is a working title. The project uses the [MIT License](LICENSE).
+Kommo uses the [MIT License](LICENSE).

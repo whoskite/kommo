@@ -1,4 +1,4 @@
-# Agent Workbench local v1
+# Kommo local v1
 
 Open `index.html` in a desktop browser. Use the sidebar to switch between the business and artist workspaces. Use the top bar to open the command center, living canvas, or editorial studio.
 

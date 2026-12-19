@@ -7,7 +7,7 @@ Completed means implemented or documented in this checkout, not merely proposed.
 - [x] Create three interactive desktop concepts.
 - [x] Capture shared product requirements and both pilot workspaces.
 - [x] Document public/private separation and background learning requirements.
-- [x] Use Agent Workbench as the working name and MIT as the initial license.
+- [x] Use Kommo as the working name and MIT as the initial license.
 - [x] Connect the three views to shared local task and review state for each workspace.
 
 ## First complete workflow
