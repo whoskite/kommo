@@ -1,0 +1,41 @@
+# Agent Workbench
+
+A workspace for directing agents around your business and creative practice.
+
+Plan a campaign, act on an idea today, or build a repeatable workflow. Keep the knowledge, tools, and results together, and choose how you see the work: a command center, a living canvas, or an editorial studio.
+
+## First workspaces
+
+- **Business operator:** Content production and marketing for a small studio, supporting both spontaneous work and planned campaigns.
+- **Artist workspace:** Creative development, publishing, and audience building, with an initial focus on an NFT and crypto channel.
+
+Both use the same foundation, with separate context, memory, tools, and projects.
+
+## Design principles
+
+- **Adapt to the person.** Support today's idea, this week's priorities, and longer campaigns without forcing a planning ritual.
+- **Keep a clear purpose.** Connect the work to an audience, an intended outcome, and a useful result.
+- **Give agents room to work.** Let them propose options and independently execute agreed work within defined limits.
+- **Learn through use.** Use edits, decisions, and results to improve relevant context and guidance in the background.
+- **Make work visible.** Show progress, sources, uncertainty, and decisions that need a person.
+- **Keep it flexible.** Design for different agent engines, tools, execution hosts, and parallel workflows.
+
+## Run locally
+
+Open [the workbench](agent-workbench-concepts/index.html) in a desktop browser. Pick a workspace in the sidebar and a view at the top. Create a task, open it under All work, and mark it done. Workspace data stays in browser storage when it is available.
+
+**Current status:** The local v1 supports two workspaces, three views, task tracking, sample approvals, and saved feedback. Agent activity is illustrative. Live execution and automatic learning are planned.
+
+## Follow the build
+
+- [Product requirements](docs/PRODUCT.md)
+- [Build checklist](docs/ROADMAP.md)
+- [Business workspace example](examples/workspaces/business-operator.md)
+- [Artist workspace example](examples/workspaces/artist.md)
+- [Prototype walkthrough](agent-workbench-concepts/README.md)
+
+## Public project, personal workspaces
+
+The intended public project contains the reusable harness, documentation, and sanitized examples. Actual company records, private creative work, credentials, and accumulated memory belong in separate private workspace storage.
+
+Agent Workbench is a working title. The project uses the [MIT License](LICENSE).
